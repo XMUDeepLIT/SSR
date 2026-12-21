@@ -167,3 +167,7 @@ data/natinst
 data/niv2
 repos
 mmlu_test/**/*.csv
+
+# Local-only TRACE splits, caches and adapter runs
+/trace-runs/
+/.venv-trace/

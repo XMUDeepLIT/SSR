@@ -4,6 +4,10 @@
 
 ![](./framework.png)
 
+## TRACE
+
+See the [TRACE guide](trace_ssr/README.md) for the eight-task benchmark on Llama 3.1 and Gemma 2. The integration uses a separate environment and defaults to a data and schedule check.
+
 ## 🧱 Codebase Structure
 
 This codebase is built on top of [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) framework.

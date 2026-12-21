@@ -1,0 +1,98 @@
+{
+  "C-STANCE/train.json": {
+    "rows": 500,
+    "sha256": "646ccbb96141b50fc8d888a7da51c1f3ba448ef75f35552f7e2b235073835dc9"
+  },
+  "C-STANCE/eval.json": {
+    "rows": 100,
+    "sha256": "175efa6b3ace29e9a1b8d30482c8e5e762e11a46f2cb6f4d02c12eefb9fc5a66"
+  },
+  "C-STANCE/test.json": {
+    "rows": 100,
+    "sha256": "fb29ad754a99f811016e2d797d285c9aac9af954c5d4003f24a43a8c007f8531"
+  },
+  "FOMC/train.json": {
+    "rows": 500,
+    "sha256": "ad55548875b28afb37d5e6af0ed241887600b6a5ae5272e04ba687d8d5d0ca5f"
+  },
+  "FOMC/eval.json": {
+    "rows": 100,
+    "sha256": "bc258307c34bb277b5158713e9ec13fc20547b53c306413fddca7da7fc10c255"
+  },
+  "FOMC/test.json": {
+    "rows": 100,
+    "sha256": "8b257fcda84600ceb000235d3af87b5ef754694d04d81c9e60bda2a632e608ba"
+  },
+  "MeetingBank/train.json": {
+    "rows": 500,
+    "sha256": "807d84a23285ee412d6367c81661bc72de8fc5dbaa3508e1f5b306d83153a701"
+  },
+  "MeetingBank/eval.json": {
+    "rows": 100,
+    "sha256": "2aa60d6d97043f52a9ab56f0b4bad3cc1c6b581a6b24bc3ee33ff543a8496c90"
+  },
+  "MeetingBank/test.json": {
+    "rows": 100,
+    "sha256": "11715340354cecc0be52dee54b6261cac2bc87f314f39e46a7db506d4f53f7d2"
+  },
+  "Py150/train.json": {
+    "rows": 500,
+    "sha256": "8a5439ee66d957f984a3518b3e8aff6a008075c00c9ca21017acf60727bba06c"
+  },
+  "Py150/eval.json": {
+    "rows": 100,
+    "sha256": "029302d12cda5332a850e2216e3a388aca61e28aa3e6a7b401ab09ca43838c70"
+  },
+  "Py150/test.json": {
+    "rows": 100,
+    "sha256": "418a4767caad60dd824ea20545246ddb7b597bed1529561abe7b1ae7fa65e9b4"
+  },
+  "ScienceQA/train.json": {
+    "rows": 500,
+    "sha256": "8f796547542ffdf89397d4750486d95c9e8fdbe16d6402b9ba6e3d44900d0599"
+  },
+  "ScienceQA/eval.json": {
+    "rows": 100,
+    "sha256": "e4cf69626f1163bed5825b34cae12542b1782698b60b0f67ba6e9cb5b4067195"
+  },
+  "ScienceQA/test.json": {
+    "rows": 100,
+    "sha256": "ed1314220ee5f3700fc4b7e93efd5810ad09ee2ce44c9b68a12c648a5ac3e3f9"
+  },
+  "NumGLUE-cm/train.json": {
+    "rows": 500,
+    "sha256": "722bbb05819949ff1496a6558f451289e64e52a3f6c34ed81c8a8889e2ce5c08"
+  },
+  "NumGLUE-cm/eval.json": {
+    "rows": 41,
+    "sha256": "87edcff354115a4c96d6eabb09f2b9c669ad895f9c5b91ff88c48bf985ca929f"
+  },
+  "NumGLUE-cm/test.json": {
+    "rows": 81,
+    "sha256": "52a3fd70e14995309cc74696f82329f2991fffe5456c805f1a76ed3c0005da7c"
+  },
+  "NumGLUE-ds/train.json": {
+    "rows": 500,
+    "sha256": "4eaff949885eef27ec9621db708452663cb24bddb478cd12b8fd66031b804b80"
+  },
+  "NumGLUE-ds/eval.json": {
+    "rows": 100,
+    "sha256": "c787627006e4f615f738df3b7d210752b6fe826f1cb1cbcda30a58587959b36e"
+  },
+  "NumGLUE-ds/test.json": {
+    "rows": 100,
+    "sha256": "8d74f9d2406df7905b85ea20e2ccce357d6399898273e3a594a800fb82180fe1"
+  },
+  "20Minuten/train.json": {
+    "rows": 500,
+    "sha256": "f83be5bd734942d55f5f26c75b58173d4de56040140ac4e04a691173ede30031"
+  },
+  "20Minuten/eval.json": {
+    "rows": 100,
+    "sha256": "16e12c727a03247162a816fbc55ed4dbcba76471b71357c3c057232db53aa4ae"
+  },
+  "20Minuten/test.json": {
+    "rows": 100,
+    "sha256": "c9ec851c744e3ae872c24023971ce3d97b96210a17eb8fae1346af8a064e5861"
+  }
+}
